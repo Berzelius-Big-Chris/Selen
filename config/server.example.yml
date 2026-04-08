@@ -1,0 +1,34 @@
+# Selen Server Configuration
+# Copy to ~/.config/selen/server.yml, or pass -c /path/to/server.yml.
+# The server creates this file automatically on first run if it does not exist.
+
+# TCP port to listen on.
+port: 4433
+
+# Bind address. Use "127.0.0.1" to restrict to localhost only.
+bind: "0.0.0.0"
+
+# Maximum simultaneous connections.
+max_connections: 50
+
+# Number of recent messages to replay to clients on join.
+message_buffer_size: 50
+
+# PGP fingerprint of the admin user. Only this user may issue /clear.
+# Leave empty to disable admin commands.
+admin_fingerprint: ""
+
+# Server name shown to clients on connect.
+server_name: "Selen Server"
+
+# Log verbosity. One of: debug, info, warn, error.
+log_level: "info"
+
+# Abuse protection (uncomment to override defaults)
+# handshake_timeout: 5          # seconds to complete handshake (0 = no timeout)
+# max_messages_per_second: 10   # max messages per client per second (0 = no limit)
+
+# Fingerprint whitelist — only these PGP fingerprints can connect.
+# Leave empty or remove to allow anyone (open server).
+# Matching is case-insensitive and space-insensitive.
+whitelist: []

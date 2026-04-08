@@ -1,0 +1,25 @@
+name: selen
+version: 0.1.0
+
+authors:
+  - Selen Contributors
+
+description: End-to-end encrypted CLI chat application
+
+crystal: ">= 1.9.0"
+
+license: MIT
+
+dependencies:
+  crysterm:
+    github: crystallabs/crysterm
+    branch: master
+
+libraries:
+  libunibilium: "*"
+
+targets:
+  selen-server:
+    main: src/server_main.cr
+  selen-client:
+    main: src/client_main.cr
