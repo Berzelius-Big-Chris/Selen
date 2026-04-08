@@ -1,0 +1,30 @@
+# Dependencies
+/lib/
+/.shards/
+
+# Build output
+/bin/
+
+# Crystal cache
+/.crystal/
+
+# Shard lock (optional — include if you want reproducible builds, exclude if library)
+# shard.lock
+
+# Editor / IDE
+.claude/
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+*.dwarf
+*.dSYM/
